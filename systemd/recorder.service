@@ -1,0 +1,16 @@
+[Unit]
+Description=Continuous Recorder Service
+After=network-online.target
+
+[Service]
+Type=simple
+Environment=PROJECT_HOME=/opt/recorder
+WorkingDirectory=${PROJECT_HOME}
+ExecStart=/usr/bin/env python3 ${PROJECT_HOME}/recorder.py
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

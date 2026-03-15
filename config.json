@@ -1,0 +1,11 @@
+{
+  "log_level": "INFO",
+  "storage_path": "output",
+  "segment_minutes": 30,
+  "retention_generations": 48,
+  "width": 1920,
+  "height": 1080,
+  "framerate": 30,
+  "codec": "h264",
+  "extra_args": []
+}
