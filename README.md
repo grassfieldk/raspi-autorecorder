@@ -1,5 +1,4 @@
-# Raspberry Pi Continuous Video Recorder
-
+# Raspberry Pi Auto Recorder
 A simple system for continuous video recording with a Raspberry Pi camera module. Old files are automatically deleted. All settings are managed via a JSON file. Future plans include Web-GUI control.
 
 ## Requirements
