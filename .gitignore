@@ -21,3 +21,6 @@ venv/
 
 # Outputs
 output/
+
+# Configs
+config.json
